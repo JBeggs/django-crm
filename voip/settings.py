@@ -1,7 +1,8 @@
+import os
 
 
-SECRET_ZADARMA_KEY = '123'
-SECRET_ZADARMA = 'secret'
+SECRET_ZADARMA_KEY = os.environ.get('ZADARMA_KEY', '')
+SECRET_ZADARMA = os.environ.get('ZADARMA_SECRET', '')
 VOIP = [
     {
         'BACKEND': 'voip.backends.zadarmabackend.ZadarmaAPI',
