@@ -136,7 +136,7 @@ else:
     }
 
 EMAIL_HOST = '<specify host>'   # 'smtp.example.com'
-EMAIL_HOST_PASSWORD = '<specify password>'
+EMAIL_HOST_PASSWORD = os.environ.get('EMAIL_HOST_PASSWORD', '')
 EMAIL_HOST_USER = 'crm@example.com'
 EMAIL_PORT = 587
 EMAIL_SUBJECT_PREFIX = 'CRM: '
